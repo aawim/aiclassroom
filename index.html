@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Classroom — Intelligent Voice-Controlled Teaching &amp; Presentation</title>
+    <meta name="description" content="Intelligent voice-controlled teaching and presentation system for live classrooms with real-time speech transcription, dynamic visual blackboard, projector student view, and Gemini AI teaching orchestrator." />
+    <meta property="og:title" content="AI Classroom — Intelligent Voice-Controlled Teaching &amp; Presentation" />
+    <meta property="og:description" content="Intelligent voice-controlled teaching and presentation system for live classrooms with real-time speech transcription, dynamic visual blackboard, projector student view, and Gemini AI teaching orchestrator." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      // In cloud container preview environments, HMR WebSockets are not forwarded by reverse proxies.
+      (function() {
+        function filterViteNotice(orig) {
+          return function() {
+            for (var i = 0; i < arguments.length; i++) {
+              var s = String(arguments[i]);
+              if (s.indexOf('failed to connect to websocket') !== -1 || s.indexOf('WebSocket closed without opened') !== -1) {
+                return;
+              }
+            }
+            orig.apply(console, arguments);
+          };
+        }
+        console.error = filterViteNotice(console.error);
+        console.warn = filterViteNotice(console.warn);
+      })();
+      window.addEventListener('error', function(e) {
+        if (e && (String(e.message).indexOf('WebSocket') !== -1 || String(e.error).indexOf('WebSocket') !== -1)) {
+          e.stopImmediatePropagation();
+          e.preventDefault();
+        }
+      }, true);
+      window.addEventListener('unhandledrejection', function(e) {
+        if (e && String(e.reason).indexOf('WebSocket') !== -1) {
+          e.stopImmediatePropagation();
+          e.preventDefault();
+        }
+      }, true);
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

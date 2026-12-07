@@ -1,0 +1,6 @@
+{
+  "name": "AI Classroom",
+  "description": "Intelligent voice-controlled teaching and presentation system for live classrooms with real-time speech transcription, dynamic visual blackboard, projector student view, and Gemini AI teaching orchestrator.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
